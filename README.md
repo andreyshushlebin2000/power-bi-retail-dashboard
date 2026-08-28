@@ -27,16 +27,6 @@
 - Power Query (очистка и преобразование)
 - GitHub (хранение кейса)
 
-## Как посмотреть
-1. Скачайте файл `<img width="1208" height="686" alt="Дашборд_тренировочный" src="https://github.com/user-attachments/assets/590b1ae4-e0c4-4596-ac83-71a397b14d61" />
-<img width="1208" height="686" alt="Дашборд_тренировочный" src="https://github.com/user-attachments/assets/1adcdcc2-0613-43eb-bd4d-51143825d8b5" />
-` из этого репозитория.
-2. Откройте его в Power BI Desktop (бесплатная версия).
-3. Для просмотра без установки смотрите скриншоты в папке `/screenshots`.
 
-## Скриншоты
-![Дашборд](screenshots/dashboard_main.png)
-*Главная страница отчёта с карточками и графиками.*
 
-![Сравнение среднего чека](screenshots/avg_check_comparison.png)
-*Сравнение среднего чека по карте и без карты.*
+
