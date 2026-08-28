@@ -1,3 +1,4 @@
+<img width="1208" height="686" alt="Дашборд_тренировочный" src="https://github.com/user-attachments/assets/8d63b921-04ca-4914-8d08-955118a7b476" />
 # Анализ розничных продаж сети «Соседушка»
 
 ## Задача
